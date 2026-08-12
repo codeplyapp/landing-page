@@ -39,3 +39,9 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# dev tooling (tidak ikut produk)
+.agents/
+CLAUDE.md
+__pycache__/
+*.pyc
